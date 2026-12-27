@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>参数堆不动了，大家开始让模型「想两遍」 — Hello, Tx.</title>
+<meta name="description" content="智谱 GLM-5.4、英伟达 Dory2.0、Grok 4.8 三家不约而同押注循环架构：不堆参数，让同一组参数多算几遍。">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">Hello, Tx<span class="grad">.</span></a>
+    <nav class="nav">
+      <a href="../index.html">首页</a>
+      <a href="../archive.html">归档</a>
+      <a href="../about.html">关于</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="切换深色模式">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="article">
+    <div class="article-head">
+      <span class="tag">AI 技术</span>
+      <h1>参数堆不动了，大家开始让模型「想两遍」</h1>
+      <div class="article-meta"><time>2026-12-27</time><span>Tx</span></div>
+    </div>
+    <div class="article-body">
+      <p>这周，AI 圈发生了一件很有意思的事：三家互不相干的公司，不约而同押注了同一条技术路线。</p>
+      <p>智谱开源的 GLM-5.4，7540 亿参数，用的是 Loop Transformer 架构：中间 28 层网络循环跑两遍，78 层的实际深度算出了 106 层的等效计算深度，官方称能力可对标 2 万亿到 3 万亿参数的模型。</p>
+      <p>英伟达的 Dory2.0 只有 40 亿参数，同样靠循环：同一组层重复计算 4 次，数学竞赛基准 AIME25 的成绩从 74.8 分涨到 94.6 分。</p>
+      <p>马斯克则在 12 月 25 日宣布，Grok 4.8 放弃原定的 1.7 万亿参数非循环方案，改用 1.8 万亿参数的循环模型，已经进入强化学习阶段，圣诞后发测试版。</p>
+      <h2>为什么大家突然都爱「循环」？</h2>
+      <p>过去三年，大模型的进步公式很简单：参数越多、数据越多、算力越多，模型越强。但这条路正在变贵，也正在变慢。训练一个万亿参数模型，成本以亿美元计；推理时每生成一个词，都要把整个模型跑一遍。</p>
+      <p>循环架构换了个思路：不增加参数，而是让同一组参数多算几遍。就像人思考难题时会在脑子里反复推敲，模型把中间层循环执行，等于用时间换深度，用计算换参数。</p>
+      <p>代价也很明确：推理更慢、更耗算力。所以循环次数成了一个可调的档位——简单问题想一遍，难题想四遍。英伟达和马斯克都在强调这种「可调推理强度」，这恰恰是循环架构最吸引人的地方：同一个模型，可以按问题难度分配思考深度。</p>
+      <h2>这意味着什么？</h2>
+      <p>第一，开源模型和闭源模型的差距可能进一步缩小。智谱已经把 GLM-5.4 的权重开放下载，支持部署、微调和商用。当循环架构让中等参数模型摸到旗舰能力，中小团队部署大模型的门槛会继续下降。</p>
+      <p>第二，推理算力的账要重新算。参数少了但循环多了，每次回答的计算量未必下降，芯片和推理优化的竞争会更激烈。</p>
+      <p>第三，基准分数要打折看。循环次数越多分数越高，但成本也越高。以后看模型发布，不能只看跑分，还要看它「想了几遍」才跑出这个分。</p>
+      <h2>写在最后</h2>
+      <p>博客停更了一阵，今天重新开始。以后这里每周会更新 5 篇 AI 资讯与工具的深度解读：不搬运标题党，只讲核实过、值得你花时间的东西。</p>
+      <p>参数堆不动了，大家开始让模型「想两遍」。你看好这条路线吗？欢迎聊聊你的看法。</p>
+    </div>
+    <div class="article-nav">
+      <a href="../index.html">← 返回首页</a>
+      <a href="../archive.html">归档 →</a>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Tx · hellotx.duckdns.org</p>
+    <p>用好奇心驱动</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
