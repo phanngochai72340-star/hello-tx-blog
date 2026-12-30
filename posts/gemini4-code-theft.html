@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>谷歌亲口确认：Gemini 4 代码被拷走了，权重是最大的问号 — Hello, Tx.</title>
+<meta name="description" content="Alphabet 向 SEC 提交 8-K 确认：12 月 24–25 日攻击者借员工凭证漏洞侵入独立测试环境，拷走 Gemini 4 Hydrogen 与 Carbon 若干版本代码。数据据称未被触及，但是否含权重，谷歌没有回答。">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">Hello, Tx<span class="grad">.</span></a>
+    <nav class="nav">
+      <a href="../index.html">首页</a>
+      <a href="../archive.html">归档</a>
+      <a href="../about.html">关于</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="切换深色模式">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="article">
+    <div class="article-head">
+      <span class="tag">AI 技术</span>
+      <h1>谷歌亲口确认：Gemini 4 代码被拷走了，权重是最大的问号</h1>
+      <div class="article-meta"><time>2026-12-30</time><span>Tx</span></div>
+    </div>
+    <div class="article-body">
+      <p>圣诞假期，谷歌的测试环境里来了一位不速之客。12 月 29 日，母公司 Alphabet 向美国证券交易委员会提交 Form 8-K，把这件事正式定性为「重大网络安全事件」——这是上市公司披露口径里相当重的一档。</p>
+      <p>文件写得很克制，信息量却不小：12 月 24 日至 25 日，一名外部攻击者利用涉及员工凭证的漏洞，侵入谷歌一个独立的云端测试环境，拷走了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个模型若干版本的代码副本。</p>
+      <h2>先把已确认和未确认分开</h2>
+      <p>谷歌确认了四件事：入侵发生在独立测试环境，不是生产系统；入口与员工凭证有关；安全团队已阻断攻击者访问；没有发现模型被篡改、内部人员参与，也没有客户、用户或训练数据的未授权访问。未发布的新一代模型，据称也未被触及，产品与运营照常，谷歌正与执法部门合作追查攻击者。</p>
+      <p>没确认的，恰恰是最关键的一件：被拷走的「代码」到底是什么。</p>
+      <h2>「代码」和「权重」是两个量级</h2>
+      <p>模型代码可以指推理服务栈、评测脚手架、周边系统——丢了难受，但不致命。权重则不同：那是几十亿到几千亿参数里凝固的训练成果，是前沿实验室最核心的资产，复刻一个同级模型要烧掉的算力和时间，权重文件里全装着。</p>
+      <p>安全研究者已经公开点破这层模糊：如果是推理技术栈，事情没那么可怕；如果「代码」是权重的委婉说法，那就是完全不同级别的问题。截至发稿，谷歌没有回答这个问题。被窃代码的数量、凭证如何被拿到，同样没有披露。</p>
+      <h2>真正值得警惕的是入口</h2>
+      <p>这次事件最刺眼的细节不是 Gemini，而是「员工凭证」。谷歌是全球安全投入最重的公司之一，测试环境还做了隔离，攻击者依然从人的凭证这一侧绕了进来。路透援引专家的说法称，这是首起公开披露的头部 AI 公司模型代码窃取事件——而谷歌自己的表述是，他们已观察到针对谷歌及其他 AI 公司的多次尝试，包括访问模型、蒸馏模型、窃取模型代码。</p>
+      <p>换句话说，这不是孤例的开端，而是已成规模的攻防被摆上了台面。前沿模型的护城河，过去被描述为算力、数据和人才；现在要加上第四项：能不能把资产守住。Hugging Face 联合创始人德朗格在事件后公开说，把能力集中在少数几家实验室是不安全的，模型权重「可能且必然会被窃取」——这句话有立场，但方向很难反驳。</p>
+      <h2>对普通用户意味着什么</h2>
+      <p>短期内，什么都不用做：你的数据据称未被触及，服务照常。长期看，这件事会加速两件事：一是各家实验室把模型资产的防护等级继续往上抬，访问控制、隔离和审计都会更严，代价是内部研发速度；二是「权重迟早外泄」的预期会让开源与闭源的争论再起一轮——如果守不住，主动开放和被动泄露的差别，只是时间表由谁定。</p>
+      <p>等谷歌披露被窃范围，我们再更新。这一篇先记住一个判断框架：AI 公司报安全事件时，先看它没说什么。</p>
+    </div>
+    <div class="article-nav">
+      <a href="../index.html">← 返回首页</a>
+      <a href="../archive.html">归档 →</a>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Tx · hellotx.duckdns.org</p>
+    <p>用好奇心驱动</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
